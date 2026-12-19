@@ -57,7 +57,7 @@
 
 ## 🤝 Let's Get Connected
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mahmoudbensaida.icu-blue?style=flat-square&logo=google-chrome)](https://mahmoudbensaida.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mahmoudbensaida.com-blue?style=flat-square&logo=google-chrome)](https://mahmoudbensaida.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-bensaida-591737211/)
 [![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=flat-square&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~015a9397ddfaabd66b)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Mahmoud-Bensaida)
